@@ -1,0 +1,543 @@
+{
+  "assessmentRevision": "763e47bf-690a-47ea-a8d8-701d619aabcc",
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-23T09:00:02.4936955Z",
+  "analysisEndTime": "2026-12-23T09:00:04.4080291Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 7,
+      "issues": 2,
+      "incidents": 11,
+      "effort": 11
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 7,
+        "Optional": 0,
+        "Potential": 4,
+        "Information": 0
+      },
+      "category": {
+        "Project": 7,
+        "Api": 4
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "PastryWorld.Core",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 16,
+        "numberOfCodeFiles": 16,
+        "linesTotal": 537,
+        "linesOfCode": 537,
+        "totalApiScanned": 447,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "2e290a82-b2f8-44ea-b6c9-0d1323820062",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "PastryWorld.Desktop",
+        "projectKind": "WinForms",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 2,
+        "linesTotal": 272,
+        "linesOfCode": 204,
+        "totalApiScanned": 367,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "64fc9c2a-a367-4733-a3ea-905c5bf22b92",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0-windows",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0-windows"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0-windows",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0-windows",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0-windows"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "PastryWorld.Editor",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 31,
+        "numberOfCodeFiles": 31,
+        "linesTotal": 3552,
+        "linesOfCode": 3552,
+        "totalApiScanned": 4139,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "41a552c5-b848-4cf6-9c31-3c7fd63a1a4b",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "PastryWorld.Engine",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 3,
+        "numberOfCodeFiles": 3,
+        "linesTotal": 372,
+        "linesOfCode": 372,
+        "totalApiScanned": 543,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "69a41512-773e-49a0-89c3-f626e1062a8a",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 2,
+      "properties": {
+        "appName": "PastryWorld.Maps",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 4,
+        "numberOfCodeFiles": 4,
+        "linesTotal": 168,
+        "linesOfCode": 168,
+        "totalApiScanned": 115,
+        "minLinesOfCodeToChange": 1,
+        "maxLinesOfCodeToChange": 1
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "73309bd5-e287-4726-a4ae-185d4f8d4db7",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "ddbabdf7-ffe3-4869-a7cd-b4dd57429122",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: System.Text.Json checks for property name conflicts ",
+          "projectPath": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "MapData? map = JsonSerializer.Deserialize\u003CMapData\u003E(openStream, _options);",
+              "protected": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.IO.Stream,System.Text.Json.JsonSerializerOptions)"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Maps\\JsonMapSerializer.cs",
+            "snippet": "MapData? map = JsonSerializer.Deserialize\u003CMapData\u003E(openStream, _options);",
+            "protectedSnippet": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.IO.Stream,System.Text.Json.JsonSerializerOptions)",
+            "label": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.IO.Stream,System.Text.Json.JsonSerializerOptions)",
+            "properties": {
+              "CharCount": "1767"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/serialization/10/property-name-validation.md",
+                "isCustom": false
+              }
+            ],
+            "line": 50,
+            "column": 8
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+      "startingProject": true,
+      "issues": 2,
+      "storyPoints": 4,
+      "properties": {
+        "appName": "PastryWorld.Tools",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 11,
+        "numberOfCodeFiles": 11,
+        "linesTotal": 534,
+        "linesOfCode": 534,
+        "totalApiScanned": 685,
+        "minLinesOfCodeToChange": 3,
+        "maxLinesOfCodeToChange": 3
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "1a482940-8d3b-4ff8-bdb7-49b7e5edc2f9",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "cf4f73a5-6dcd-4254-a0a3-76fc5e454c9f",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: System.Text.Json checks for property name conflicts ",
+          "projectPath": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var config = JsonSerializer.Deserialize\u003CTilesetConfigDto\u003E(jsonContent, jsonOptions);",
+              "protected": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.String,System.Text.Json.JsonSerializerOptions)"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Tools\\TilesetLoader.cs",
+            "snippet": "var config = JsonSerializer.Deserialize\u003CTilesetConfigDto\u003E(jsonContent, jsonOptions);",
+            "protectedSnippet": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.String,System.Text.Json.JsonSerializerOptions)",
+            "label": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.String,System.Text.Json.JsonSerializerOptions)",
+            "properties": {
+              "CharCount": "4499"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/serialization/10/property-name-validation.md",
+                "isCustom": false
+              }
+            ],
+            "line": 48,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0a59e905-b8c2-4e3a-825f-d4b291dae6bd",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: System.Text.Json checks for property name conflicts ",
+          "projectPath": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JsonSerializer.Deserialize\u003CSpriteManifest\u003E(json);",
+              "protected": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.String,System.Text.Json.JsonSerializerOptions)"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Tools\\SpriteCutterTool.cs",
+            "snippet": "return JsonSerializer.Deserialize\u003CSpriteManifest\u003E(json);",
+            "protectedSnippet": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.String,System.Text.Json.JsonSerializerOptions)",
+            "label": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.String,System.Text.Json.JsonSerializerOptions)",
+            "properties": {
+              "CharCount": "3411"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/serialization/10/property-name-validation.md",
+                "isCustom": false
+              }
+            ],
+            "line": 110,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "a13eefcd-20ad-416e-b0c8-be3474bc3a0c",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: System.Text.Json checks for property name conflicts ",
+          "projectPath": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "AnimationSet? set = JsonSerializer.Deserialize\u003CAnimationSet\u003E(openStream, _options);",
+              "protected": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.IO.Stream,System.Text.Json.JsonSerializerOptions)"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Tools\\JsonAnimationSerializer.cs",
+            "snippet": "AnimationSet? set = JsonSerializer.Deserialize\u003CAnimationSet\u003E(openStream, _options);",
+            "protectedSnippet": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.IO.Stream,System.Text.Json.JsonSerializerOptions)",
+            "label": "M:System.Text.Json.JsonSerializer.Deserialize\u0060\u00601(System.IO.Stream,System.Text.Json.JsonSerializerOptions)",
+            "properties": {
+              "CharCount": "1728"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/serialization/10/property-name-validation.md",
+                "isCustom": false
+              }
+            ],
+            "line": 52,
+            "column": 8
+          }
+        }
+      ],
+      "features": []
+    },
+    {
+      "path": "src\\PastryWorld.Tests\\PatryWorld.Tests.csproj",
+      "startingProject": true,
+      "issues": 1,
+      "storyPoints": 1,
+      "properties": {
+        "appName": "PatryWorld.Tests",
+        "projectKind": "ClassLibrary",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 0,
+        "numberOfCodeFiles": 0,
+        "linesTotal": 0,
+        "linesOfCode": 0,
+        "totalApiScanned": 0,
+        "minLinesOfCodeToChange": 0,
+        "maxLinesOfCodeToChange": 0
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "b532b030-c8ac-46a5-8451-b367a2c9c6ce",
+          "ruleId": "Project.0002",
+          "projectPath": "src\\PastryWorld.Tests\\PatryWorld.Tests.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net10.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "src\\PastryWorld.Tests\\PatryWorld.Tests.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        }
+      ],
+      "features": []
+    }
+  ],
+  "rules": {
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    }
+  }
+}

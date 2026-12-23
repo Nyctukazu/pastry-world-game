@@ -1,0 +1,1411 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 12,
+    "totalVersionDriftInstances": 2,
+    "targetFramework": "net10.0",
+    "packages": [
+      {
+        "name": "MonoGame.Content.Builder.Task",
+        "totalProjectCount": 5,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "3.8.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.8.5.1",
+            "projects": [
+              "PastryWorld.Desktop"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "3.8.1.303",
+            "projects": [
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "MonoGame.Framework.DesktopGL",
+        "totalProjectCount": 6,
+        "distinctVersionCount": 2,
+        "recommendedVersion": "3.8.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.8.5.1",
+            "projects": [
+              "PastryWorld.Core",
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          },
+          {
+            "version": "3.8.5",
+            "projects": [
+              "PastryWorld.Engine"
+            ],
+            "isRecommended": false
+          }
+        ]
+      },
+      {
+        "name": "AlexMacocian.MonoGame.ImGuiNet",
+        "totalProjectCount": 5,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "projects": [
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "ImGui.NET",
+        "totalProjectCount": 5,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.91.6.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.91.6.1",
+            "projects": [
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MonoGame.Library.OpenAL",
+        "totalProjectCount": 6,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.24.3.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.24.3.4",
+            "projects": [
+              "PastryWorld.Core",
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "MonoGame.Library.SDL",
+        "totalProjectCount": 6,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.32.10.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.32.10.2",
+            "projects": [
+              "PastryWorld.Core",
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "NVorbis",
+        "totalProjectCount": 6,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "0.10.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "0.10.4",
+            "projects": [
+              "PastryWorld.Core",
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Buffers",
+        "totalProjectCount": 5,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.1",
+            "projects": [
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Memory",
+        "totalProjectCount": 6,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.3",
+            "projects": [
+              "PastryWorld.Core",
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Numerics.Vectors",
+        "totalProjectCount": 5,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.0",
+            "projects": [
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.CompilerServices.Unsafe",
+        "totalProjectCount": 5,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ValueTuple",
+        "totalProjectCount": 6,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.0",
+            "projects": [
+              "PastryWorld.Core",
+              "PastryWorld.Desktop",
+              "PastryWorld.Editor",
+              "PastryWorld.Engine",
+              "PastryWorld.Maps",
+              "PastryWorld.Tools"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "PastryWorld.Core",
+      "path": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "MonoGame.Framework.DesktopGL",
+            "version": "3.8.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Core\\PastryWorld.Core.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Library.OpenAL",
+            "version": "1.24.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.OpenAL"
+            ]
+          },
+          {
+            "name": "MonoGame.Library.SDL",
+            "version": "2.32.10.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.SDL"
+            ]
+          },
+          {
+            "name": "NVorbis",
+            "version": "0.10.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.ValueTuple",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.ValueTuple"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "PastryWorld.Desktop",
+      "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "AlexMacocian.MonoGame.ImGuiNet",
+            "version": "1.1.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "ImGui.NET",
+            "version": "1.91.6.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Content.Builder.Task",
+            "version": "3.8.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Framework.DesktopGL",
+            "version": "3.8.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Library.OpenAL",
+            "version": "1.24.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.OpenAL"
+            ]
+          },
+          {
+            "name": "MonoGame.Library.SDL",
+            "version": "2.32.10.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.SDL"
+            ]
+          },
+          {
+            "name": "NVorbis",
+            "version": "0.10.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Numerics.Vectors",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Numerics.Vectors"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.ValueTuple",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.ValueTuple"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [
+          {
+            "name": "PastryWorld.Core",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+            "compatibility": "valid"
+          },
+          {
+            "name": "PastryWorld.Engine",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj",
+            "compatibility": "valid"
+          },
+          {
+            "name": "PastryWorld.Editor",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj",
+            "compatibility": "valid"
+          },
+          {
+            "name": "PastryWorld.Maps",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj",
+            "compatibility": "valid"
+          },
+          {
+            "name": "PastryWorld.Tools",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Desktop\\PastryWorld.Desktop.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "PastryWorld.Editor",
+      "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "AlexMacocian.MonoGame.ImGuiNet",
+            "version": "1.1.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "ImGui.NET",
+            "version": "1.91.6.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Content.Builder.Task",
+            "version": "3.8.1.303",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "AlexMacocian.MonoGame.ImGuiNet \u003E MonoGame.Content.Builder.Task"
+            ]
+          },
+          {
+            "name": "MonoGame.Framework.DesktopGL",
+            "version": "3.8.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Library.OpenAL",
+            "version": "1.24.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.OpenAL"
+            ]
+          },
+          {
+            "name": "MonoGame.Library.SDL",
+            "version": "2.32.10.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.SDL"
+            ]
+          },
+          {
+            "name": "NVorbis",
+            "version": "0.10.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Numerics.Vectors",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Numerics.Vectors"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.ValueTuple",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.ValueTuple"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [
+          {
+            "name": "PastryWorld.Core",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+            "compatibility": "valid"
+          },
+          {
+            "name": "PastryWorld.Maps",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj",
+            "compatibility": "valid"
+          },
+          {
+            "name": "PastryWorld.Tools",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Editor\\PastryWorld.Editor.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "PastryWorld.Engine",
+      "path": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "AlexMacocian.MonoGame.ImGuiNet",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Tools \u003E AlexMacocian.MonoGame.ImGuiNet"
+            ]
+          },
+          {
+            "name": "ImGui.NET",
+            "version": "1.91.6.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Tools \u003E ImGui.NET"
+            ]
+          },
+          {
+            "name": "MonoGame.Content.Builder.Task",
+            "version": "3.8.1.303",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Tools \u003E AlexMacocian.MonoGame.ImGuiNet \u003E MonoGame.Content.Builder.Task"
+            ]
+          },
+          {
+            "name": "MonoGame.Framework.DesktopGL",
+            "version": "3.8.5",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Library.OpenAL",
+            "version": "1.24.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.OpenAL"
+            ]
+          },
+          {
+            "name": "MonoGame.Library.SDL",
+            "version": "2.32.10.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.SDL"
+            ]
+          },
+          {
+            "name": "NVorbis",
+            "version": "0.10.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Tools \u003E ImGui.NET \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Numerics.Vectors",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Tools \u003E ImGui.NET \u003E System.Numerics.Vectors"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Tools \u003E ImGui.NET \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.ValueTuple",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.ValueTuple"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [
+          {
+            "name": "PastryWorld.Tools",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "PastryWorld.Maps",
+      "path": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "AlexMacocian.MonoGame.ImGuiNet",
+            "version": "1.1.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Engine \u003E PastryWorld.Tools \u003E AlexMacocian.MonoGame.ImGuiNet"
+            ]
+          },
+          {
+            "name": "ImGui.NET",
+            "version": "1.91.6.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Engine \u003E PastryWorld.Tools \u003E ImGui.NET"
+            ]
+          },
+          {
+            "name": "MonoGame.Content.Builder.Task",
+            "version": "3.8.1.303",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Engine \u003E PastryWorld.Tools \u003E AlexMacocian.MonoGame.ImGuiNet \u003E MonoGame.Content.Builder.Task"
+            ]
+          },
+          {
+            "name": "MonoGame.Framework.DesktopGL",
+            "version": "3.8.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Core \u003E MonoGame.Framework.DesktopGL"
+            ]
+          },
+          {
+            "name": "MonoGame.Library.OpenAL",
+            "version": "1.24.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Core \u003E MonoGame.Framework.DesktopGL \u003E MonoGame.Library.OpenAL"
+            ]
+          },
+          {
+            "name": "MonoGame.Library.SDL",
+            "version": "2.32.10.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Core \u003E MonoGame.Framework.DesktopGL \u003E MonoGame.Library.SDL"
+            ]
+          },
+          {
+            "name": "NVorbis",
+            "version": "0.10.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Core \u003E MonoGame.Framework.DesktopGL \u003E NVorbis"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Engine \u003E PastryWorld.Tools \u003E ImGui.NET \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Core \u003E MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Numerics.Vectors",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Engine \u003E PastryWorld.Tools \u003E ImGui.NET \u003E System.Numerics.Vectors"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Engine \u003E PastryWorld.Tools \u003E ImGui.NET \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.ValueTuple",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "PastryWorld.Core \u003E MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.ValueTuple"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [
+          {
+            "name": "PastryWorld.Core",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+            "compatibility": "valid"
+          },
+          {
+            "name": "PastryWorld.Engine",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Maps\\PastryWorld.Maps.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Engine\\PastryWorld.Engine.csproj",
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "PastryWorld.Tools",
+      "path": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "AlexMacocian.MonoGame.ImGuiNet",
+            "version": "1.1.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "ImGui.NET",
+            "version": "1.91.6.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Content.Builder.Task",
+            "version": "3.8.1.303",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "AlexMacocian.MonoGame.ImGuiNet \u003E MonoGame.Content.Builder.Task"
+            ]
+          },
+          {
+            "name": "MonoGame.Framework.DesktopGL",
+            "version": "3.8.5.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "MonoGame.Library.OpenAL",
+            "version": "1.24.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.OpenAL"
+            ]
+          },
+          {
+            "name": "MonoGame.Library.SDL",
+            "version": "2.32.10.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E MonoGame.Library.SDL"
+            ]
+          },
+          {
+            "name": "NVorbis",
+            "version": "0.10.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.5.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Numerics.Vectors",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Numerics.Vectors"
+            ]
+          },
+          {
+            "name": "System.Runtime.CompilerServices.Unsafe",
+            "version": "6.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "ImGui.NET \u003E System.Runtime.CompilerServices.Unsafe"
+            ]
+          },
+          {
+            "name": "System.ValueTuple",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "MonoGame.Framework.DesktopGL \u003E NVorbis \u003E System.ValueTuple"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [
+          {
+            "name": "PastryWorld.Core",
+            "isTransitive": false,
+            "definedIn": [
+              {
+                "path": "src\\PastryWorld.Tools\\PastryWorld.Tools.csproj"
+              }
+            ],
+            "referencedProjectPath": "src\\PastryWorld.Core\\PastryWorld.Core.csproj",
+            "compatibility": "valid"
+          }
+        ],
+        "frameworkReferences": []
+      }
+    },
+    {
+      "name": "PatryWorld.Tests",
+      "path": "src\\PastryWorld.Tests\\PatryWorld.Tests.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}
