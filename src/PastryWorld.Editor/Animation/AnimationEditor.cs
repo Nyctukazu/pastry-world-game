@@ -88,26 +88,37 @@ public class AnimationEditor
     {
         if (_animationSet == null) return;
 
+        var io = ImGui.GetIO();
+
         _timeline.Tick(gameTime);
+        _filePanel.Update();
 
         MouseState mouse = Mouse.GetState();
-        bool leftJustPressed = mouse.LeftButton == ButtonState.Pressed && _prevMouse.LeftButton == ButtonState.Released;
+       
 
-        if (leftJustPressed && _timeline.SelectedLayer != null)
+        
+
+        if (!io.WantCaptureMouse)
         {
-            var clip = _animationSet.GetActiveClip(_currentDirection);
-            var layer = clip.Layers.Find(l => l.PartName == _timeline.SelectedLayer);
 
-            if (layer != null && layer.Keyframes.TryGetValue(_timeline.SelectedFrame, out var kf))
+            bool leftJustPressed = mouse.LeftButton == ButtonState.Pressed && _prevMouse.LeftButton == ButtonState.Released;
+
+            if (leftJustPressed && _timeline.SelectedLayer != null)
             {
-                kf.X = (int)(worldMouse.X - _characterOrigin.X);
-                kf.Y = (int)(worldMouse.Y - _characterOrigin.Y);
+                var clip = _animationSet.GetActiveClip(_currentDirection);
+                var layer = clip.Layers.Find(l => l.PartName == _timeline.SelectedLayer);
+
+                if (layer != null && layer.Keyframes.TryGetValue(_timeline.SelectedFrame, out var kf))
+                {
+                    kf.X = (int)(worldMouse.X - _characterOrigin.X);
+                    kf.Y = (int)(worldMouse.Y - _characterOrigin.Y);
+                }
             }
         }
-        _filePanel.Update();
+        
+
         _prevMouse = mouse;
 
-        var io = ImGui.GetIO();
 
         if (!io.WantTextInput && io.KeyCtrl && ImGui.IsKeyPressed(ImGuiKey.S))
         {

@@ -58,7 +58,6 @@ public class LevelEditor
     public void Update(XnaVector2 mouseWorldPos)
     {
         int activeTileId = _palette.SelectedTileId;
-        if (ImGui.GetIO().WantCaptureMouse) return;
 
         _mouseWorldPos = mouseWorldPos;
 
@@ -82,7 +81,6 @@ public class LevelEditor
 
         _commandManager.ProcessShortcuts();
 
-        if (io.WantCaptureMouse) return;
     }
 
     public void Draw(SpriteBatch spriteBatch, Rectangle visibleWorldBounds, Texture2D pixel)
