@@ -24,6 +24,7 @@ public class AnimationCompositeRenderer
     public AnimationCompositeRenderer(AnimationEditor editor)
     {
         _editor = editor;
+        _timeline = editor.Timeline;
     }
 
     public void DrawWorld(SpriteBatch spriteBatch, XnaRectangle visibleWorldBounds, Texture2D pixel)
