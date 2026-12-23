@@ -126,11 +126,6 @@ public class WorldEditorSystem : IEditorSystem
         _editorCamera.UpdateInput(destinationRect, scale);
         _editorCamera.Update(gameTime);
         
-        if (ImGui.GetIO().WantCaptureMouse)
-        {
-            return;
-        }
-
         XnaMatrix combinedViewMatrix = _camera.GetViewMatrix() * _editorCamera.GetViewMatrix();
         XnaMatrix invertedView = XnaMatrix.Invert(combinedViewMatrix);
 

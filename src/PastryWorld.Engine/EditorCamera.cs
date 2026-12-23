@@ -81,6 +81,7 @@ public class EditorCamera
 
     public void UpdateInput(XnaRectangle destinationRect, float scale)
     {
+        var io = ImGui.GetIO();
         KeyboardState keyState = Keyboard.GetState();
         MouseState mouseState = Mouse.GetState();
 
@@ -92,10 +93,11 @@ public class EditorCamera
         
         XnaVector2 canvasMousePos = GetCanvasMousePosition(mouseState, destinationRect, scale);
 
-        if (ImGui.GetIO().WantCaptureMouse)
+        if (io.WantCaptureMouse)
         {
             _previousKeyboardState = keyState;
             _previousCanvasMousePos = canvasMousePos;
+            return;
         }
 
         while (TouchPanel.IsGestureAvailable)
@@ -129,7 +131,7 @@ public class EditorCamera
 
         bool isMiddlePan = mouseState.MiddleButton == ButtonState.Pressed;
         bool isRightPan = mouseState.RightButton == ButtonState.Pressed;
-        bool isSpacePan = keyState.IsKeyDown(Keys.Space);
+        bool isSpacePan = !io.WantTextInput && keyState.IsKeyDown(Keys.Space);
 
         if (isMiddlePan || isRightPan || isSpacePan)
         {
@@ -162,24 +164,26 @@ public class EditorCamera
                 SetZoomAt(Zoom * zoomFactor, canvasMousePos);
             }
 
-
-            if (JustPressed(keyState, Keys.OemPlus) || JustPressed(keyState, Keys.Add))
+            if (!io.WantTextInput)
             {
-                ZoomIn(canvasMousePos);
-            }
-            if (JustPressed(keyState, Keys.OemMinus) || JustPressed(keyState, Keys.Subtract))
-            {
-                ZoomOut(canvasMousePos);
-            }
-            if (JustPressed(keyState, Keys.D0) || JustPressed(keyState, Keys.NumPad0))
-            {
-                SetZoomAt(3.0f, canvasMousePos);
+                
+            
+                if (JustPressed(keyState, Keys.OemPlus) || JustPressed(keyState, Keys.Add))
+                {
+                    ZoomIn(canvasMousePos);
+                }
+                if (JustPressed(keyState, Keys.OemMinus) || JustPressed(keyState, Keys.Subtract))
+                {
+                    ZoomOut(canvasMousePos);
+                }
+                if (JustPressed(keyState, Keys.D0) || JustPressed(keyState, Keys.NumPad0))
+                {
+                    SetZoomAt(3.0f, canvasMousePos);
+                }
             }
         
         }
 
-        _previousScrollValue = mouseState.ScrollWheelValue;
-        _previousHorizontalScrollValue = mouseState.HorizontalScrollWheelValue;
         _previousKeyboardState = keyState;
         _previousCanvasMousePos = canvasMousePos;
     }

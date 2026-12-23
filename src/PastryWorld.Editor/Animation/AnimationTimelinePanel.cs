@@ -55,7 +55,10 @@ public class AnimationTimelinePanel
     /// <param name="gameTime">The game time</param>
     public void Tick(GameTime gameTime)
     {
+
         if (!_isPlaying || _clip == null || _clip.FrameCount <= 0) return;
+
+        
 
         _playbackTimer += (float)gameTime.ElapsedGameTime.TotalSeconds;
         const float frameDuration = 1f / AnimationClip.Fps;
